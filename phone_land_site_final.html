@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PHONE LAND — Réparation & Vente</title>
+  <meta name="description" content="Réparation rapide et vente de téléphones, tablettes et ordinateurs à Rouen.">
+  <style>
+    :root{--accent:#0ea5a4;--dark:#0f172a;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Arial, sans-serif; margin:0; color:var(--dark); line-height:1.5}
+    header{background:linear-gradient(180deg, rgba(14,165,164,0.07), rgba(14,165,164,0.02)); padding:40px 16px}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:700;font-size:1.2rem}
+    nav a{margin-left:18px;text-decoration:none;color:var(--dark);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;padding:36px 0}
+    .hero h1{font-size:2rem;margin:0}
+    .hero p{color:var(--muted);margin:8px 0 18px}
+    .cta{display:inline-block;background:var(--accent);color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}
+    .card-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px}
+    .card{background:#fff;padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    section{padding:44px 0}
+    h2{margin:0 0 12px}
+    .services-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .service{background:linear-gradient(180deg,#fff,#fbfdfe);padding:18px;border-radius:10px;border:1px solid #e6eef0}
+    footer{background:#0b1220;color:#fff;padding:24px 0;margin-top:24px}
+    .contact-grid{display:grid;grid-template-columns:1fr;gap:16px}
+    label{display:block;font-weight:700;margin-bottom:6px}
+    input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #d1d5db}
+    .small{color:var(--muted);font-size:0.95rem}
+    @media(min-width:900px){.hero{grid-template-columns:1fr 420px}.contact-grid{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">PHONE LAND</div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#about">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="container hero">
+      <div>
+        <h1>Réparation & vente de téléphones, tablettes et ordinateurs</h1>
+        <p class="small">Réparation express — Pièces d'origine & reconditionnés — Diagnostic gratuit en boutique.</p>
+        <a class="cta" href="#contact">Prendre rendez-vous</a>
+        <div class="card-row" style="margin-top:18px">
+          <div class="card">
+            <strong>Ouvert aujourd'hui</strong>
+            <p class="small">Lundi — Samedi : 9:00 — 19:00</p>
+          </div>
+          <div class="card">
+            <strong>Appelez-nous</strong>
+            <p class="small">07 53 35 03 50</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="card" style="text-align:center">
+          <img src="https://via.placeholder.com/360x200?text=Photo+magasin" alt="Photo magasin" style="width:100%;border-radius:8px;margin-bottom:12px">
+          <strong>PHONE LAND</strong>
+          <p class="small">Adresse: 29 Rue Alsace Lorraine, 76000 Rouen</p>
+          <a class="cta" href="#contact" style="display:inline-block;margin-top:8px">Nous trouver</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="services">
+      <h2>Nos services</h2>
+      <p class="small">Expertise sur toutes marques — Diagnostics rapides — Réparations garanties.</p>
+      <div class="services-list">
+        <div class="service">
+          <h3>Réparation smartphones</h3>
+          <p class="small">Changement d'écran, batterie, prise de charge, désoxydation, etc.</p>
+        </div>
+        <div class="service">
+          <h3>Tablettes & iPad</h3>
+          <p class="small">Remplacement d'écran, réparation caméra, mise à jour logicielle.</p>
+        </div>
+        <div class="service">
+          <h3>Ordinateurs & PC</h3>
+          <p class="small">Dépannage, remplacement SSD/HDD, optimisation & récupération de données.</p>
+        </div>
+        <div class="service">
+          <h3>Vente & Reconditionné</h3>
+          <p class="small">Smartphones testés, reconditionnés et garantis — accessoires.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>À propos</h2>
+      <p class="small">Depuis 20XX, PHONE LAND aide les habitants de Rouen avec des réparations rapides et honnêtes. Notre équipe est certifiée pour travailler sur toutes les marques populaires.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact & plan</h2>
+      <div class="contact-grid">
+        <div>
+          <p class="small"><strong>Adresse :</strong> 29 Rue Alsace Lorraine, 76000 Rouen</p>
+          <p class="small"><strong>Téléphone :</strong> <a href="tel:+33753350350">07 53 35 03 50</a></p>
+          <p class="small"><strong>Horaires :</strong><br> Lundi — Samedi : 9:00 — 19:00<br> Dimanche : Fermé</p>
+
+          <!-- Google Maps iframe classique (pas besoin de clé API) -->
+          <div style="margin-top:12px;border-radius:8px;overflow:hidden;border:1px solid #e6eef0">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2621.187058633438!2d1.098740315674123!3d49.43883127937475!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e0d93c0c4f63c1%3A0xabcdef1234567890!2s29%20Rue%20d%27Alsace-Lorraine%2C%2076000%20Rouen!5e0!3m2!1sfr!2sfr!4v1695012345678!5m2!1sfr!2sfr"
+              width="100%" height="260" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+        <div>
+          <!-- Formulaire prêt pour Formspree -->
+          <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <label for="name">Nom</label>
+            <input id="name" name="name" placeholder="Votre nom" required>
+
+            <label for="phone">Téléphone</label>
+            <input id="phone" name="phone" placeholder="07 53 35 03 50" required>
+
+            <label for="message">Message / Créneau souhaité</label>
+            <textarea id="message" name="message" rows="4" placeholder="Décrivez le problème ou proposez un créneau"></textarea>
+
+            <p class="small">En envoyant ce formulaire vous acceptez d'être recontacté.</p>
+            <button type="submit" class="cta" style="border:none">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+      <div>
+        <strong>PHONE LAND</strong>
+        <div class="small">29 Rue Alsace Lorraine — 76000 Rouen</div>
+      </div>
+      <div class="small">© <span id="yr"></span> PHONE LAND — Tous droits réservés</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
